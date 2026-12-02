@@ -1,0 +1,5 @@
+step,rows
+Raw rows loaded,20491
+After removing empty reviews,20491
+After removing duplicate reviews,20491
+After text cleaning (empty results dropped),20491
