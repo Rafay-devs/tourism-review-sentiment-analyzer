@@ -1,0 +1,46 @@
+label,word,weight
+Negative,terrible,3.723
+Negative,worst,3.457
+Negative,not,3.282
+Negative,dirty,3.191
+Negative,no,3.137
+Negative,rude,2.87
+Negative,told,2.814
+Negative,bad,2.609
+Negative,not stay,2.574
+Negative,poor,2.572
+Negative,not recommend,2.499
+Negative,unhelpful,2.223
+Negative,uncomfortable,2.121
+Negative,disappointing,2.11
+Negative,awful,2.066
+Neutral,ok,3.618
+Neutral,average,3.541
+Neutral,nothing special,2.836
+Neutral,not bad,2.395
+Neutral,bit,2.389
+Neutral,location,2.281
+Neutral,decent,2.243
+Neutral,rating,2.135
+Neutral,place great,2.11
+Neutral,okay,1.984
+Neutral,fine,1.961
+Neutral,clean,1.939
+Neutral,average hotel,1.877
+Neutral,location hotel,1.851
+Neutral,nice,1.851
+Positive,great,5.668
+Positive,loved,4.274
+Positive,excellent,4.229
+Positive,perfect,3.876
+Positive,wonderful,3.855
+Positive,fantastic,3.61
+Positive,great hotel,2.684
+Positive,quiet,2.648
+Positive,amazing,2.628
+Positive,comfortable,2.613
+Positive,helpful,2.48
+Positive,definitely stay,2.349
+Positive,best,2.336
+Positive,not disappointed,2.33
+Positive,highly,2.294

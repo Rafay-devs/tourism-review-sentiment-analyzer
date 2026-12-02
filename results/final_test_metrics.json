@@ -1,0 +1,47 @@
+{
+  "model": "Logistic Regression",
+  "test_macro_f1": 0.6938,
+  "test_accuracy": 0.818,
+  "baseline_macro_f1": 0.2828,
+  "ms_per_review": 0.33,
+  "repeatable": true,
+  "per_class": {
+    "Negative": {
+      "precision": 0.739568345323741,
+      "recall": 0.7993779160186625,
+      "f1-score": 0.7683109118086696,
+      "support": 643.0
+    },
+    "Neutral": {
+      "precision": 0.33687405159332323,
+      "recall": 0.5080091533180778,
+      "f1-score": 0.4051094890510949,
+      "support": 437.0
+    },
+    "Positive": {
+      "precision": 0.9533697632058288,
+      "recall": 0.8668433256045048,
+      "f1-score": 0.9080499653018737,
+      "support": 3019.0
+    },
+    "accuracy": 0.8180043913149548,
+    "macro avg": {
+      "precision": 0.6766040533742976,
+      "recall": 0.7247434649804151,
+      "f1-score": 0.6938234553872128,
+      "support": 4099.0
+    },
+    "weighted avg": {
+      "precision": 0.8541058115901061,
+      "recall": 0.8180043913149548,
+      "f1-score": 0.8325102728115783,
+      "support": 4099.0
+    }
+  },
+  "pass_rules": {
+    "1. Beats baseline": true,
+    "2. Macro F1 >= 0.75": false,
+    "3. Under 1 second per review": true,
+    "4. Same result every time": true
+  }
+}
