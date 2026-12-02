@@ -3,7 +3,7 @@
   "test_macro_f1": 0.6938,
   "test_accuracy": 0.818,
   "baseline_macro_f1": 0.2828,
-  "ms_per_review": 0.33,
+  "ms_per_review": 0.25,
   "repeatable": true,
   "per_class": {
     "Negative": {
